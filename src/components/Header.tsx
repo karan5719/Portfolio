@@ -19,7 +19,7 @@ export default function Header({ activeSection, scrollToSection }: HeaderProps) 
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  const navItems = ['home', 'about', 'skills', 'projects', 'contact']
+  const navItems = ['home', 'about', 'skills', 'experience', 'projects', 'contact']
 
   return (
     <motion.nav
