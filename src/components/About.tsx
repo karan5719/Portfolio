@@ -32,9 +32,9 @@ export default function About() {
             <div className="absolute inset-0 bg-purple-400/20 rounded-full -rotate-6"></div>
             <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-gray-800 shadow-lg">
               <img 
-                src="/images/myself.jpeg" 
+                src="/images/himanshu-profile.png"
                 alt="Himanshu Kumar"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-center"
               />
             </div>
           </motion.div>
@@ -50,34 +50,26 @@ export default function About() {
             <div className="space-y-6 text-gray-400">
               <p className="text-lg leading-relaxed">
                 Hello! I'm <span className="font-bold text-purple-400">Himanshu Kumar</span>, a passionate 
-                <span className="font-bold text-purple-400"> fourth-year B.Tech student</span> at 
-                <span className="font-bold text-purple-400"> IIIT Kalyani, West Bengal</span>, 
-                specializing in <span className="font-bold text-purple-400">Computer Science and Engineering</span>.
+                <span className="font-bold text-purple-400"> Computer Science graduate</span> from
+                <span className="font-bold text-purple-400"> IIIT Kalyani, West Bengal</span>.
               </p>
               
               <p className="text-lg leading-relaxed">
-                As an <span className="font-bold text-purple-400">aspiring engineer</span>, I'm driven by a deep passion for 
-                <span className="font-bold text-purple-400"> problem-solving</span> and building 
-                <span className="font-bold text-purple-400"> impactful tech solutions</span>. My favorite programming language is 
-                <span className="font-bold text-purple-400"> Python</span>, and I love exploring its applications in:
+                I build practical <span className="font-bold text-purple-400">AI and software solutions</span>,
+                with hands-on experience in <span className="font-bold text-purple-400">machine learning</span>,
+                <span className="font-bold text-purple-400"> natural language processing</span>, and
+                <span className="font-bold text-purple-400"> retrieval-augmented generation</span>.
               </p>
-              
-              <ul className="list-none space-y-2 mb-6">
-                <li className="font-medium text-gray-300">• Machine Learning</li>
-                <li className="font-medium text-gray-300">• Natural Language Processing</li>
-                <li className="font-medium text-gray-300">• Software Development</li>
-              </ul>
 
               <p className="text-lg leading-relaxed">
-                In web development, I specialize in <span className="font-bold text-purple-400">React</span>, 
-                <span className="font-bold text-purple-400"> TypeScript</span>, and modern 
-                <span className="font-bold text-purple-400"> CSS frameworks</span>. I'm committed to writing 
-                <span className="font-bold text-purple-400"> clean, maintainable code</span> and creating 
-                <span className="font-bold text-purple-400"> intuitive user interfaces</span>.
+                I use <span className="font-bold text-purple-400">Python</span> for data-driven systems and
+                <span className="font-bold text-purple-400"> React and TypeScript</span> to turn them into
+                accessible, reliable applications. I enjoy solving ambiguous problems, evaluating model outputs,
+                and turning research ideas into measurable real-world products.
               </p>
               
               <p className="text-lg leading-relaxed italic">
-                I'm constantly learning, growing, and pushing boundaries to turn innovative ideas into real-world solutions.
+                Currently, I'm focused on AI systems, applied NLP, and building thoughtful end-to-end software experiences.
               </p>
             </div>
           </motion.div>

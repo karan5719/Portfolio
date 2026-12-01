@@ -51,9 +51,8 @@ export default function Hero({ scrollToSection }: HeroProps) {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-gray-400 text-lg sm:text-xl max-w-2xl leading-relaxed"
             >
-              I'm a software developer specializing in building exceptional digital experiences.
-              Currently, I'm focused on building accessible, human-centered products using modern web technologies
-              and clean design principles.
+              I'm an AI and software developer building practical machine learning, NLP, and RAG applications.
+              I combine Python-based systems with React and TypeScript to create reliable, human-centered products.
             </motion.p>
 
             {/* CTA Buttons */}
