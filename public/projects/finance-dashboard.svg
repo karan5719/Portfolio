@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#111827"/>
+  <rect x="48" y="48" width="864" height="444" rx="24" fill="#0f172a" stroke="#8b5cf6" stroke-width="3"/>
+  <text x="88" y="112" fill="#f9fafb" font-size="36" font-family="Arial" font-weight="700">Finance Dashboard</text>
+  <rect x="88" y="145" width="238" height="110" rx="16" fill="#1e293b"/>
+  <rect x="350" y="145" width="238" height="110" rx="16" fill="#1e293b"/>
+  <rect x="612" y="145" width="238" height="110" rx="16" fill="#1e293b"/>
+  <text x="112" y="188" fill="#a78bfa" font-size="20" font-family="Arial">Revenue</text>
+  <text x="374" y="188" fill="#60a5fa" font-size="20" font-family="Arial">Expenses</text>
+  <text x="636" y="188" fill="#34d399" font-size="20" font-family="Arial">Balance</text>
+  <polyline points="96,420 180,380 264,390 348,330 432,350 516,290 600,310 684,250 768,270 842,210" fill="none" stroke="#a78bfa" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -9,26 +9,35 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "Banking Management System",
-    description: "A full-featured desktop banking application built using Python and MySQL. Includes admin and customer dashboards, account operations, loan management, ATM locator, and report generation.",
-    image: "/projects/bank.png",
-    tags: ["Python", "Tkinter", "MySQL", "FPDF"],
-    github: "https://github.com/karan5719/Banking_System"
+    title: "Finance Dashboard",
+    description: "A full-stack financial management platform with transaction tracking, role-based access, JWT authentication, PostgreSQL storage, analytics dashboards, and data visualization.",
+    image: "/projects/finance-dashboard.svg",
+    tags: ["React", "FastAPI", "PostgreSQL", "JWT", "Docker"],
+    github: "https://github.com/karan5719/Finance_dashboard",
+    demo: "https://finance-dashboard-two-tan.vercel.app/login"
   },
   {
-    title: "Sanskrit Sandhi & POS Tagger",
-    description: "Constructed a hybrid NLP pipeline using a BiLSTM-CRF architecture to automate Sanskrit compound word splitting and POS tagging, achieving 72% accuracy. Created custom tokenization and sequence modeling logic to handle complex phonetic and morphological patterns in the Devanagari script.",
-    image: "/projects/sanskrit-sandhi.svg",
-    tags: ["Python", "PyTorch", "CRF", "scikit-learn", "NumPy", "NLTK", "Gradio"],
-    github: "https://github.com/karan5719/sanskrit-sandhi-pos-tagger",
-    demo: "https://huggingface.co/spaces/karan5719/Sanskirt_Sandhi_Pos_Tagger"
+    title: "Sanskrit NLP Pipeline",
+    description: "A deployed Sanskrit NLP toolkit combining hybrid BiLSTM sandhi splitting, CRF POS tagging, reverse joining, optional AI sloka analysis, and multi-language translation.",
+    image: "/projects/sanskrit-nlp.svg",
+    tags: ["Python", "PyTorch", "CRF", "BiLSTM", "Gradio", "NLP"],
+    github: "https://github.com/karan5719/ML--BASED-SANSKRIT-SANDHI-ANALYZER-",
+    demo: "https://huggingface.co/spaces/karan5719/MLBasedSanskritAnalyazer"
   },
   {
-    title: "Dashboard-NoteVault",
-    description: "Planned and developed a full-stack productivity platform using Django, integrating note management, project tracking, and goal planning. Modeled normalized relational schemas with secure user-level data isolation to ensure integrity and access control.",
-    image: "/projects/notevault.svg",
-    tags: ["Django", "Python", "SQLite3", "HTML5", "CSS3", "JavaScript", "Gunicorn"],
-    github: "https://github.com/karan5719/Dashboard-NoteVault"
+    title: "RAG Project",
+    description: "A production-oriented retrieval-augmented generation system using hybrid BM25 and vector retrieval, cross-encoder reranking, citation verification, evaluation metrics, and Langfuse monitoring.",
+    image: "/projects/rag-project.svg",
+    tags: ["Python", "Llama 3.2", "ChromaDB", "RAG", "Langfuse", "Docker"],
+    github: "https://github.com/karan5719/RAG_Project"
+  },
+  {
+    title: "WindCast Monitor",
+    description: "A Next.js forecast monitoring dashboard that compares UK wind generation with BMRS forecasts, filters configurable horizons, and visualizes forecast accuracy and reliable capacity.",
+    image: "/projects/wind-monitor.svg",
+    tags: ["Next.js", "TypeScript", "Recharts", "Python", "Time-Series"],
+    github: "https://github.com/karan5719/wind-forecast-app",
+    demo: "https://wind-forecast-app-gamma.vercel.app"
   },
   {
     title: "Library Management System",
@@ -37,20 +46,6 @@ export const projects: Project[] = [
     tags: ["Python", "Flask", "MySQL", "Jinja2", "Gunicorn", "Railway"],
     github: "https://github.com/karan5719/Library_management_system",
     demo: "https://librarymanagementsystem-production-86b1.up.railway.app"
-  },
-  {
-    title: "Rule-Based Sanskrit Sandhi Splitting",
-    description: "A Python-based tool for splitting Sanskrit compound words (Sandhi) into their constituent parts using predefined grammatical rules. Utilizes text files containing nouns, adjectives, and adverbs, and outputs results in CSV format.",
-    image: "/projects/ruled.png",
-    tags: ["Python", "Natural Language Processing", "Sanskrit", "Rule-Based System"],
-    github: "https://github.com/karan5719/RULE-based-sanskirt-sandhi-spliiting"
-  },
-  {
-    title: "ML-Based Model for Sandhi Splitting",
-    description: "A machine learning-based model developed using Python, Jupyter Notebooks, and TensorFlow/Keras for splitting Sanskrit compound words (Sandhi) into their constituent parts. Utilizes BiLSTM and Seq2Seq architectures trained on a dataset of over 10,000 words.",
-    image: "/projects/mlbased.png",
-    tags: ["Python", "TensorFlow", "Keras", "BiLSTM", "Seq2Seq", "Sanskrit NLP"],
-    github: "https://github.com/karan5719/ML-BASED-MODEL-FOR-SANDHI-SPLIITING"
   },
   {
     title: "Modern Portfolio Website",

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#111827"/>
+  <rect x="48" y="48" width="864" height="444" rx="24" fill="#172033" stroke="#8b5cf6" stroke-width="3"/>
+  <text x="88" y="112" fill="#f9fafb" font-size="36" font-family="Arial" font-weight="700">Sanskrit NLP Pipeline</text>
+  <rect x="88" y="150" width="784" height="72" rx="12" fill="#252f46"/>
+  <text x="112" y="197" fill="#c4b5fd" font-size="28" font-family="Arial">रामायणम् → राम | अयनम्</text>
+  <rect x="88" y="250" width="240" height="180" rx="16" fill="#1e293b"/>
+  <rect x="360" y="250" width="240" height="180" rx="16" fill="#1e293b"/>
+  <rect x="632" y="250" width="240" height="180" rx="16" fill="#1e293b"/>
+  <text x="112" y="310" fill="#a78bfa" font-size="22" font-family="Arial">Sandhi</text>
+  <text x="384" y="310" fill="#60a5fa" font-size="22" font-family="Arial">POS</text>
+  <text x="656" y="310" fill="#34d399" font-size="22" font-family="Arial">Translation</text>
+</svg>
